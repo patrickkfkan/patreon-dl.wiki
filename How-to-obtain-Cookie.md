@@ -4,10 +4,7 @@
    - Choose the Network tab.
    - Select XHR filter.
    - Enter 'posts' in the Filter box.
-2. On a creator's page, click on the 'Posts' tab.
-
-![image](https://github.com/user-attachments/assets/bc717458-da18-4b77-aa0b-a7eacd982e10)
-
+2. Visit a creator's page.
 3. Click on one of the entries starting with 'posts' that appear in the Developer Tools.
 4. Scroll down in the **Headers** tab until you see **Cookie** under **Request Headers**.
 5. Right-click on the value of Cookie and select Copy Value.
